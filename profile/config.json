@@ -1,0 +1,96 @@
+{
+  "username": "kauankelvin7",
+  "headerName": "KAUAN",
+  "role": "Engenharia de Software · Back-end & Automação (Java, Spring Boot, Python)",
+  "location": "DF, Brasil",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": { "left": 0.15, "top": 0.0, "width": 0.70, "height": 0.70 },
+  "about": [
+    {
+      "message": "feat(backend): construindo APIs multi-tenant com Java 17, Spring Boot 3 e PostgreSQL",
+      "date": "hoje"
+    },
+    {
+      "message": "study(java): aprofundando arquitetura, persistência e testes automatizados em 14 módulos",
+      "date": "esta semana"
+    },
+    {
+      "message": "feat(oss): 2 PRs de localização Android/Fastlane mesclados no RustDesk",
+      "date": "set/2026"
+    },
+    {
+      "message": "init(dev): unindo experiência em suporte de TI e processos reais com Engenharia de Software",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Python",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "FastAPI",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "Selenium",
+    "Docker",
+    "GitHub Actions",
+    "JUnit 5",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "Omni",
+      "url": "https://github.com/kauankelvin7/Omni",
+      "description": "Back-end multi-tenant para gestão de clínicas com isolamento por tenant_id via JWT.",
+      "language": "Java",
+      "tags": ["Spring Boot", "PostgreSQL", "Docker"]
+    },
+    {
+      "name": "Leve",
+      "url": "https://github.com/kauankelvin7/Leve",
+      "description": "Agenda offline-first com controle otimista de revisões, fila offline e resolução de conflitos.",
+      "language": "TypeScript",
+      "tags": ["React", "Firebase", "PWA"]
+    },
+    {
+      "name": "RepoLens",
+      "url": "https://github.com/kauankelvin7/RepoLens",
+      "description": "Diagnóstico determinístico de repositórios GitHub com GitHub App (JWT RS256) e webhooks HMAC.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "GitHub API", "Security"]
+    },
+    {
+      "name": "Automação Clínica Odontológica",
+      "url": "https://github.com/kauankelvin7/Automacao-Clinica-Odontologica",
+      "description": "RPA de faturamento odontológico com redução estimada de 8 min para 40 s por guia (~91,7%).",
+      "language": "Python",
+      "tags": ["Selenium", "RPA", "Logs"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfólio",
+      "url": "https://kauankelvindev.vercel.app/",
+      "icon": "portfolio"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kauankelvin7",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kauan-kelvin",
+      "icon": "linkedin"
+    },
+    {
+      "label": "E-mail",
+      "url": "mailto:kelvinkauan722@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
