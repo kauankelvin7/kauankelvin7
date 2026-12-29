@@ -54,7 +54,7 @@
   <rect class="tw-blk" style="animation-delay:0.42s" x="71" y="126" width="72" height="14" rx="3" fill="#4A2C16" stroke="rgba(36, 23, 16, 0.14)" stroke-width="0.6"/>
   <rect class="tw-blk" style="animation-delay:0.48s" x="71" y="108" width="72" height="14" rx="3" fill="#4A2C16" stroke="rgba(36, 23, 16, 0.14)" stroke-width="0.6"/>
   <rect class="tw-blk" style="animation-delay:0.54s" x="71" y="90" width="72" height="14" rx="3" fill="#4A2C16" stroke="rgba(36, 23, 16, 0.14)" stroke-width="0.6"/>
-  <text class="tw-num" style="animation-delay:0.68s" x="107" y="79" font-size="15.5" font-weight="800" fill="#241710" text-anchor="middle">1.531</text>
+  <text class="tw-num" style="animation-delay:0.68s" x="107" y="79" font-size="15.5" font-weight="800" fill="#241710" text-anchor="middle">1.535</text>
   <text x="107" y="294" font-size="12" font-weight="500" letter-spacing="0.2" fill="#7A6352" text-anchor="middle">Commits</text>
   <rect x="175" y="252" width="72" height="14" rx="3" fill="#ECE2D5"/>
   <rect x="175" y="234" width="72" height="14" rx="3" fill="#ECE2D5"/>
